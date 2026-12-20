@@ -52,4 +52,5 @@ in rec {
   cengluan = pkgs.callPackage ./pkgs/cengluan {inherit bdflib;};
   bdflib = pkgs.callPackage ./pkgs/python/bdflib {};
   zmdcursor = pkgs.callPackage ./pkgs/zmdcursor {};
+  requiem-cursor = pkgs.callPackage ./pkgs/requiem-cursor {};
 }
