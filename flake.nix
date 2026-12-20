@@ -29,7 +29,7 @@
         };
       });
     packages = forAllSystems (system: nixpkgs.lib.filterAttrs (_: v: nixpkgs.lib.isDerivation v) self.legacyPackages.${system});
-    overlays.defalut = import ./overlay.nix;
+    overlays.default = import ./overlay.nix;
     nixConfig = {
       extra-substituters = [
         "https://konecho.cachix.org"
